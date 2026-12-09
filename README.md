@@ -10,13 +10,13 @@ Currently learning, experimenting, making mistakes, and turning little ideas int
 
 ### 🍃 About me
 
-⟡ Studying Artificial Intelligence & Data Science.
-⟡ Exploring the world of AI and Machine Learning.
-⟡ Learning by developing my own projects.
-⟡ Currently developing my Python skills.
-⟡ Personal interest on space throughout my life.
-⟡ Lover of cute aesthetics, colors, and creative ideas.
-⟡ Believer in learning something new every day.
+- ⟡ Studying Artificial Intelligence & Data Science.
+- ⟡ Exploring the world of AI and Machine Learning.
+- ⟡ Learning by developing my own projects.
+- ⟡ Currently developing my Python skills.
+- ⟡ Personal interest on space throughout my life.
+- ⟡ Lover of cute aesthetics, colors, and creative ideas.
+- ⟡ Believer in learning something new every day.
 
 ### Expertise
 
@@ -65,11 +65,11 @@ Currently learning, experimenting, making mistakes, and turning little ideas int
 
 A garden of ideas that will keep growing!
 
-⟡  **Backend Project:** The Cytadel, a multi-realm network enabling trade and alliances through a Maester-based system, featuring network configuration, realm management, and an interactive command terminal.
-⟡ **Machine Learning:** Uroniaerovna, a Streamlit-powered machine learning application that analyzes astronomical FITS images to classify galaxy morphology and predict redshift, transforming complex space data into scientific insights. 
-⟡ **Object Oriented Programming:** Nudeye Project, a Java-based optical store management application featuring customer authentication, product browsing, shopping cart and checkout functionality, built with a layered OOP architecture and hybrid cloud/local data persistence.
-⟡ **AI & RAG Project**: LSDatasheet Chat, a multilingual AI-powered assistant based on streamlit that transforms technical PDFs into searchable knowledge using local language models, vector databases, and intelligent retrieval, with support for English, Spanish, and Catalan. 
-⟡ **Personal Experiments:** Always in progress!
+- ⟡  **Backend Project:** The Cytadel, a multi-realm network enabling trade and alliances through a Maester-based system, featuring network configuration, realm management, and an interactive command terminal.
+- ⟡ **Machine Learning:** Uroniaerovna, a Streamlit-powered machine learning application that analyzes astronomical FITS images to classify galaxy morphology and predict redshift, transforming complex space data into scientific insights. 
+- ⟡ **Object Oriented Programming:** Nudeye Project, a Java-based optical store management application featuring customer authentication, product browsing, shopping cart and checkout functionality, built with a layered OOP architecture and hybrid cloud/local data persistence.
+- ⟡ **AI & RAG Project**: LSDatasheet Chat, a multilingual AI-powered assistant based on streamlit that transforms technical PDFs into searchable knowledge using local language models, vector databases, and intelligent retrieval, with support for English, Spanish, and Catalan. 
+- ⟡ **Personal Experiments:** Always in progress!
 
 ### ☁️ A piece of my personality
 
