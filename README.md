@@ -99,9 +99,10 @@ class Dmeymen:
 ### 🍵 My GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Dmeymen&show_icons=true&hide_border=true&bg_color=F0FAF4&title_color=4C8065&icon_color=73A98A&text_color=547363" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dmeymen&layout=compact&hide_border=true&bg_color=F0FAF4&title_color=4C8065&text_color=547363" height="165" />
+  <img src="./profile/stats.svg" height="165" alt="GitHub Stats" />
+  <img src="./profile/top-langs.svg" height="165" alt="Top Languages" />
 </p>
+
 
 ### 💌 Let's connect!
 
