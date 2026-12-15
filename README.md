@@ -71,31 +71,6 @@ A garden of ideas that will keep growing!
 - ⟡ **AI & RAG Project**: LSDatasheet Chat, a multilingual AI-powered assistant based on streamlit that transforms technical PDFs into searchable knowledge using local language models, vector databases, and intelligent retrieval, with support for English, Spanish, and Catalan. 
 - ⟡ **Personal Experiments:** Always in progress!
 
-### ☁️ A piece of my personality
-
-```python
-class Dmeymen:
-    role = "Future AI & Data Science Engineer"
-
-    interests = [
-        "Artificial Intelligence",
-        "Machine Learning",
-        "Agentic workflows",
-        "Space"
-    ]
-
-    personality = [
-        "Curious",
-        "Creative",
-        "Always learning"
-    ]
-
-    current_mission = "Turning curiosity into code 🌱"
-
-    def keep_growing(self):
-        return "Learn, experiment, repeat!"
-```
-
 ### 🍵 My GitHub activity
 
 <p align="center">
